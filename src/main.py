@@ -4,6 +4,7 @@ from pathlib import Path
 
 from request_generator import RequestGenerator
 from simulator import Simulator
+from esp32_client import ESP32Client
 
 
 def main():
@@ -12,28 +13,46 @@ def main():
 
     parser.add_argument(
         "--headless",
-        action="store_true",
-        help="Run without graphical interface"
+        action="store_true"
+    )
+
+    parser.add_argument(
+        "--esp32-ip",
+        default=None
     )
 
     args = parser.parse_args()
 
     root = Path(__file__).resolve().parent.parent
 
-    config_path = root / "config/simulation.json"
-
-    with open(config_path) as file:
+    with open(root / "config/simulation.json") as file:
         config = json.load(file)
 
     generator = RequestGenerator(config)
-
     requests = generator.generate_requests()
 
     generator.save_requests(
         root / "data/requests.json"
     )
 
-    simulator = Simulator(config, requests)
+    allocator = None
+
+    if args.esp32_ip:
+
+        allocator = ESP32Client(
+            args.esp32_ip,
+            config["communication"]["port"],
+            config["simulation"]["time_step"]
+        )
+
+        print("Mode: ESP32 WiFi")
+
+    else:
+        print("Mode: Local Python")
+
+    simulator = Simulator(
+        config, requests, allocator
+    )
 
     if args.headless:
         simulator.run()
