@@ -1,0 +1,25 @@
+{
+    "greedy": {
+        "total_requests": 100,
+        "completed_requests": 100,
+        "total_waiting_time": 196,
+        "total_ride_time": 682,
+        "total_travel_time": 878,
+        "average_waiting_time": 1.96,
+        "average_travel_time": 8.78,
+        "total_stops": 200,
+        "simulation_time": 1746
+    },
+    "nearest": {
+        "total_requests": 100,
+        "completed_requests": 100,
+        "total_waiting_time": 250,
+        "total_ride_time": 690,
+        "total_travel_time": 940,
+        "average_waiting_time": 2.5,
+        "average_travel_time": 9.4,
+        "total_stops": 200,
+        "simulation_time": 1746
+    },
+    "improvement_percent": 6.595744680851063
+}

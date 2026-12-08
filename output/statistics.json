@@ -1,0 +1,11 @@
+{
+    "total_requests": 100,
+    "completed_requests": 100,
+    "total_waiting_time": 196,
+    "total_ride_time": 682,
+    "total_travel_time": 878,
+    "average_waiting_time": 1.96,
+    "average_travel_time": 8.78,
+    "total_stops": 200,
+    "simulation_time": 1746
+}

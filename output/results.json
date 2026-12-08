@@ -1,0 +1,2302 @@
+[
+    {
+        "request_id": 1,
+        "time": 25,
+        "src": 1,
+        "target": 0,
+        "elevator_id": 1,
+        "pickup_time": 26,
+        "arrival_time": 30,
+        "total_time": 5,
+        "event": "request"
+    },
+    {
+        "time": 26,
+        "floor": 1,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 30,
+        "floor": 0,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 2,
+        "time": 53,
+        "src": 4,
+        "target": 3,
+        "elevator_id": 2,
+        "pickup_time": 53,
+        "arrival_time": 58,
+        "total_time": 5,
+        "event": "request"
+    },
+    {
+        "time": 53,
+        "floor": 4,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "time": 58,
+        "floor": 3,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "request_id": 3,
+        "time": 65,
+        "src": 2,
+        "target": 1,
+        "elevator_id": 2,
+        "pickup_time": 66,
+        "arrival_time": 70,
+        "total_time": 5,
+        "event": "request"
+    },
+    {
+        "time": 66,
+        "floor": 2,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "time": 70,
+        "floor": 1,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "request_id": 4,
+        "time": 91,
+        "src": 8,
+        "target": 1,
+        "elevator_id": 3,
+        "pickup_time": 92,
+        "arrival_time": 102,
+        "total_time": 11,
+        "event": "request"
+    },
+    {
+        "time": 92,
+        "floor": 8,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "time": 102,
+        "floor": 1,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "request_id": 5,
+        "time": 114,
+        "src": 6,
+        "target": 0,
+        "elevator_id": 2,
+        "pickup_time": 119,
+        "arrival_time": 128,
+        "total_time": 14,
+        "event": "request"
+    },
+    {
+        "request_id": 6,
+        "time": 119,
+        "src": 1,
+        "target": 3,
+        "elevator_id": 1,
+        "pickup_time": 120,
+        "arrival_time": 125,
+        "total_time": 6,
+        "event": "request"
+    },
+    {
+        "time": 119,
+        "floor": 6,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "time": 120,
+        "floor": 1,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 125,
+        "floor": 3,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 128,
+        "floor": 0,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "request_id": 7,
+        "time": 131,
+        "src": 8,
+        "target": 9,
+        "elevator_id": 1,
+        "pickup_time": 136,
+        "arrival_time": 140,
+        "total_time": 9,
+        "event": "request"
+    },
+    {
+        "request_id": 8,
+        "time": 136,
+        "src": 8,
+        "target": 3,
+        "elevator_id": 3,
+        "pickup_time": 143,
+        "arrival_time": 151,
+        "total_time": 15,
+        "event": "request"
+    },
+    {
+        "time": 136,
+        "floor": 8,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 140,
+        "floor": 9,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 143,
+        "floor": 8,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "time": 151,
+        "floor": 3,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "request_id": 9,
+        "time": 163,
+        "src": 8,
+        "target": 6,
+        "elevator_id": 1,
+        "pickup_time": 164,
+        "arrival_time": 169,
+        "total_time": 6,
+        "event": "request"
+    },
+    {
+        "time": 164,
+        "floor": 8,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 169,
+        "floor": 6,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 10,
+        "time": 175,
+        "src": 7,
+        "target": 9,
+        "elevator_id": 1,
+        "pickup_time": 176,
+        "arrival_time": 181,
+        "total_time": 6,
+        "event": "request"
+    },
+    {
+        "time": 176,
+        "floor": 7,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 181,
+        "floor": 9,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 11,
+        "time": 188,
+        "src": 0,
+        "target": 2,
+        "elevator_id": 2,
+        "pickup_time": 188,
+        "arrival_time": 194,
+        "total_time": 6,
+        "event": "request"
+    },
+    {
+        "time": 188,
+        "floor": 0,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "time": 194,
+        "floor": 2,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "request_id": 12,
+        "time": 215,
+        "src": 6,
+        "target": 5,
+        "elevator_id": 1,
+        "pickup_time": 218,
+        "arrival_time": 222,
+        "total_time": 7,
+        "event": "request"
+    },
+    {
+        "time": 218,
+        "floor": 6,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 222,
+        "floor": 5,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 13,
+        "time": 228,
+        "src": 2,
+        "target": 3,
+        "elevator_id": 2,
+        "pickup_time": 228,
+        "arrival_time": 233,
+        "total_time": 5,
+        "event": "request"
+    },
+    {
+        "time": 228,
+        "floor": 2,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "time": 233,
+        "floor": 3,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "request_id": 14,
+        "time": 257,
+        "src": 5,
+        "target": 1,
+        "elevator_id": 1,
+        "pickup_time": 257,
+        "arrival_time": 265,
+        "total_time": 8,
+        "event": "request"
+    },
+    {
+        "time": 257,
+        "floor": 5,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 15,
+        "time": 264,
+        "src": 6,
+        "target": 1,
+        "elevator_id": 2,
+        "pickup_time": 267,
+        "arrival_time": 275,
+        "total_time": 11,
+        "event": "request"
+    },
+    {
+        "time": 265,
+        "floor": 1,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 267,
+        "floor": 6,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "time": 275,
+        "floor": 1,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "request_id": 16,
+        "time": 280,
+        "src": 5,
+        "target": 9,
+        "elevator_id": 3,
+        "pickup_time": 282,
+        "arrival_time": 289,
+        "total_time": 9,
+        "event": "request"
+    },
+    {
+        "time": 282,
+        "floor": 5,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "time": 289,
+        "floor": 9,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "request_id": 17,
+        "time": 293,
+        "src": 0,
+        "target": 7,
+        "elevator_id": 1,
+        "pickup_time": 294,
+        "arrival_time": 304,
+        "total_time": 11,
+        "event": "request"
+    },
+    {
+        "time": 294,
+        "floor": 0,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 304,
+        "floor": 7,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 18,
+        "time": 315,
+        "src": 1,
+        "target": 6,
+        "elevator_id": 2,
+        "pickup_time": 315,
+        "arrival_time": 324,
+        "total_time": 9,
+        "event": "request"
+    },
+    {
+        "time": 315,
+        "floor": 1,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "request_id": 19,
+        "time": 322,
+        "src": 8,
+        "target": 4,
+        "elevator_id": 1,
+        "pickup_time": 323,
+        "arrival_time": 330,
+        "total_time": 8,
+        "event": "request"
+    },
+    {
+        "time": 323,
+        "floor": 8,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 324,
+        "floor": 6,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "time": 330,
+        "floor": 4,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 20,
+        "time": 347,
+        "src": 9,
+        "target": 5,
+        "elevator_id": 3,
+        "pickup_time": 347,
+        "arrival_time": 355,
+        "total_time": 8,
+        "event": "request"
+    },
+    {
+        "time": 347,
+        "floor": 9,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "time": 355,
+        "floor": 5,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "request_id": 21,
+        "time": 370,
+        "src": 3,
+        "target": 1,
+        "elevator_id": 1,
+        "pickup_time": 371,
+        "arrival_time": 376,
+        "total_time": 6,
+        "event": "request"
+    },
+    {
+        "time": 371,
+        "floor": 3,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 22,
+        "time": 376,
+        "src": 3,
+        "target": 4,
+        "elevator_id": 3,
+        "pickup_time": 378,
+        "arrival_time": 382,
+        "total_time": 6,
+        "event": "request"
+    },
+    {
+        "time": 376,
+        "floor": 1,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 378,
+        "floor": 3,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "time": 382,
+        "floor": 4,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "request_id": 23,
+        "time": 383,
+        "src": 3,
+        "target": 1,
+        "elevator_id": 1,
+        "pickup_time": 385,
+        "arrival_time": 390,
+        "total_time": 7,
+        "event": "request"
+    },
+    {
+        "time": 385,
+        "floor": 3,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 390,
+        "floor": 1,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 24,
+        "time": 400,
+        "src": 4,
+        "target": 7,
+        "elevator_id": 3,
+        "pickup_time": 400,
+        "arrival_time": 407,
+        "total_time": 7,
+        "event": "request"
+    },
+    {
+        "time": 400,
+        "floor": 4,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "time": 407,
+        "floor": 7,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "request_id": 25,
+        "time": 425,
+        "src": 5,
+        "target": 2,
+        "elevator_id": 2,
+        "pickup_time": 426,
+        "arrival_time": 432,
+        "total_time": 7,
+        "event": "request"
+    },
+    {
+        "time": 426,
+        "floor": 5,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "time": 432,
+        "floor": 2,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "request_id": 26,
+        "time": 441,
+        "src": 5,
+        "target": 3,
+        "elevator_id": 3,
+        "pickup_time": 443,
+        "arrival_time": 448,
+        "total_time": 7,
+        "event": "request"
+    },
+    {
+        "time": 443,
+        "floor": 5,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "time": 448,
+        "floor": 3,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "request_id": 27,
+        "time": 467,
+        "src": 4,
+        "target": 1,
+        "elevator_id": 3,
+        "pickup_time": 468,
+        "arrival_time": 474,
+        "total_time": 7,
+        "event": "request"
+    },
+    {
+        "time": 468,
+        "floor": 4,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "time": 474,
+        "floor": 1,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "request_id": 28,
+        "time": 491,
+        "src": 2,
+        "target": 8,
+        "elevator_id": 1,
+        "pickup_time": 492,
+        "arrival_time": 501,
+        "total_time": 10,
+        "event": "request"
+    },
+    {
+        "time": 492,
+        "floor": 2,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 501,
+        "floor": 8,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 29,
+        "time": 519,
+        "src": 3,
+        "target": 2,
+        "elevator_id": 2,
+        "pickup_time": 520,
+        "arrival_time": 524,
+        "total_time": 5,
+        "event": "request"
+    },
+    {
+        "time": 520,
+        "floor": 3,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "time": 524,
+        "floor": 2,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "request_id": 30,
+        "time": 538,
+        "src": 6,
+        "target": 4,
+        "elevator_id": 1,
+        "pickup_time": 540,
+        "arrival_time": 545,
+        "total_time": 7,
+        "event": "request"
+    },
+    {
+        "time": 540,
+        "floor": 6,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 545,
+        "floor": 4,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 31,
+        "time": 563,
+        "src": 8,
+        "target": 3,
+        "elevator_id": 1,
+        "pickup_time": 567,
+        "arrival_time": 575,
+        "total_time": 12,
+        "event": "request"
+    },
+    {
+        "time": 567,
+        "floor": 8,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 575,
+        "floor": 3,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 32,
+        "time": 589,
+        "src": 5,
+        "target": 0,
+        "elevator_id": 1,
+        "pickup_time": 591,
+        "arrival_time": 599,
+        "total_time": 10,
+        "event": "request"
+    },
+    {
+        "time": 591,
+        "floor": 5,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 599,
+        "floor": 0,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 33,
+        "time": 601,
+        "src": 0,
+        "target": 5,
+        "elevator_id": 3,
+        "pickup_time": 602,
+        "arrival_time": 610,
+        "total_time": 9,
+        "event": "request"
+    },
+    {
+        "time": 602,
+        "floor": 0,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "time": 610,
+        "floor": 5,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "request_id": 34,
+        "time": 618,
+        "src": 4,
+        "target": 1,
+        "elevator_id": 3,
+        "pickup_time": 619,
+        "arrival_time": 625,
+        "total_time": 7,
+        "event": "request"
+    },
+    {
+        "time": 619,
+        "floor": 4,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "time": 625,
+        "floor": 1,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "request_id": 35,
+        "time": 629,
+        "src": 9,
+        "target": 5,
+        "elevator_id": 2,
+        "pickup_time": 636,
+        "arrival_time": 643,
+        "total_time": 14,
+        "event": "request"
+    },
+    {
+        "time": 636,
+        "floor": 9,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "request_id": 36,
+        "time": 640,
+        "src": 7,
+        "target": 6,
+        "elevator_id": 3,
+        "pickup_time": 646,
+        "arrival_time": 650,
+        "total_time": 10,
+        "event": "request"
+    },
+    {
+        "time": 643,
+        "floor": 5,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "time": 646,
+        "floor": 7,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "time": 650,
+        "floor": 6,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "request_id": 37,
+        "time": 665,
+        "src": 7,
+        "target": 2,
+        "elevator_id": 3,
+        "pickup_time": 666,
+        "arrival_time": 674,
+        "total_time": 9,
+        "event": "request"
+    },
+    {
+        "time": 666,
+        "floor": 7,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "time": 674,
+        "floor": 2,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "request_id": 38,
+        "time": 678,
+        "src": 2,
+        "target": 3,
+        "elevator_id": 3,
+        "pickup_time": 678,
+        "arrival_time": 683,
+        "total_time": 5,
+        "event": "request"
+    },
+    {
+        "time": 678,
+        "floor": 2,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "time": 683,
+        "floor": 3,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "request_id": 39,
+        "time": 706,
+        "src": 8,
+        "target": 4,
+        "elevator_id": 2,
+        "pickup_time": 709,
+        "arrival_time": 716,
+        "total_time": 10,
+        "event": "request"
+    },
+    {
+        "time": 709,
+        "floor": 8,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "time": 716,
+        "floor": 4,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "request_id": 40,
+        "time": 734,
+        "src": 9,
+        "target": 6,
+        "elevator_id": 2,
+        "pickup_time": 739,
+        "arrival_time": 745,
+        "total_time": 11,
+        "event": "request"
+    },
+    {
+        "time": 739,
+        "floor": 9,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "time": 745,
+        "floor": 6,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "request_id": 41,
+        "time": 757,
+        "src": 6,
+        "target": 5,
+        "elevator_id": 2,
+        "pickup_time": 757,
+        "arrival_time": 762,
+        "total_time": 5,
+        "event": "request"
+    },
+    {
+        "time": 757,
+        "floor": 6,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "time": 762,
+        "floor": 5,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "request_id": 42,
+        "time": 769,
+        "src": 2,
+        "target": 8,
+        "elevator_id": 3,
+        "pickup_time": 770,
+        "arrival_time": 779,
+        "total_time": 10,
+        "event": "request"
+    },
+    {
+        "time": 770,
+        "floor": 2,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "time": 779,
+        "floor": 8,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "request_id": 43,
+        "time": 789,
+        "src": 1,
+        "target": 0,
+        "elevator_id": 1,
+        "pickup_time": 790,
+        "arrival_time": 794,
+        "total_time": 5,
+        "event": "request"
+    },
+    {
+        "time": 790,
+        "floor": 1,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 794,
+        "floor": 0,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 44,
+        "time": 797,
+        "src": 2,
+        "target": 6,
+        "elevator_id": 1,
+        "pickup_time": 799,
+        "arrival_time": 806,
+        "total_time": 9,
+        "event": "request"
+    },
+    {
+        "time": 799,
+        "floor": 2,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 806,
+        "floor": 6,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 45,
+        "time": 821,
+        "src": 1,
+        "target": 6,
+        "elevator_id": 2,
+        "pickup_time": 825,
+        "arrival_time": 833,
+        "total_time": 12,
+        "event": "request"
+    },
+    {
+        "time": 825,
+        "floor": 1,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "time": 833,
+        "floor": 6,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "request_id": 46,
+        "time": 838,
+        "src": 9,
+        "target": 7,
+        "elevator_id": 3,
+        "pickup_time": 839,
+        "arrival_time": 844,
+        "total_time": 6,
+        "event": "request"
+    },
+    {
+        "time": 839,
+        "floor": 9,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "time": 844,
+        "floor": 7,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "request_id": 47,
+        "time": 859,
+        "src": 4,
+        "target": 8,
+        "elevator_id": 1,
+        "pickup_time": 861,
+        "arrival_time": 868,
+        "total_time": 9,
+        "event": "request"
+    },
+    {
+        "time": 861,
+        "floor": 4,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 48,
+        "time": 864,
+        "src": 1,
+        "target": 8,
+        "elevator_id": 2,
+        "pickup_time": 869,
+        "arrival_time": 879,
+        "total_time": 15,
+        "event": "request"
+    },
+    {
+        "time": 868,
+        "floor": 8,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 869,
+        "floor": 1,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "time": 879,
+        "floor": 8,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "request_id": 49,
+        "time": 893,
+        "src": 4,
+        "target": 5,
+        "elevator_id": 3,
+        "pickup_time": 896,
+        "arrival_time": 900,
+        "total_time": 7,
+        "event": "request"
+    },
+    {
+        "time": 896,
+        "floor": 4,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "time": 900,
+        "floor": 5,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "request_id": 50,
+        "time": 901,
+        "src": 4,
+        "target": 6,
+        "elevator_id": 3,
+        "pickup_time": 904,
+        "arrival_time": 909,
+        "total_time": 8,
+        "event": "request"
+    },
+    {
+        "time": 904,
+        "floor": 4,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "time": 909,
+        "floor": 6,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "request_id": 51,
+        "time": 911,
+        "src": 7,
+        "target": 0,
+        "elevator_id": 1,
+        "pickup_time": 912,
+        "arrival_time": 922,
+        "total_time": 11,
+        "event": "request"
+    },
+    {
+        "time": 912,
+        "floor": 7,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 922,
+        "floor": 0,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 52,
+        "time": 939,
+        "src": 4,
+        "target": 8,
+        "elevator_id": 3,
+        "pickup_time": 941,
+        "arrival_time": 948,
+        "total_time": 9,
+        "event": "request"
+    },
+    {
+        "time": 941,
+        "floor": 4,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "time": 948,
+        "floor": 8,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "request_id": 53,
+        "time": 968,
+        "src": 2,
+        "target": 8,
+        "elevator_id": 1,
+        "pickup_time": 970,
+        "arrival_time": 979,
+        "total_time": 11,
+        "event": "request"
+    },
+    {
+        "time": 970,
+        "floor": 2,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 54,
+        "time": 976,
+        "src": 4,
+        "target": 8,
+        "elevator_id": 2,
+        "pickup_time": 980,
+        "arrival_time": 987,
+        "total_time": 11,
+        "event": "request"
+    },
+    {
+        "time": 979,
+        "floor": 8,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 980,
+        "floor": 4,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "time": 987,
+        "floor": 8,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "request_id": 55,
+        "time": 1000,
+        "src": 3,
+        "target": 2,
+        "elevator_id": 1,
+        "pickup_time": 1005,
+        "arrival_time": 1009,
+        "total_time": 9,
+        "event": "request"
+    },
+    {
+        "time": 1005,
+        "floor": 3,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 1009,
+        "floor": 2,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 56,
+        "time": 1016,
+        "src": 2,
+        "target": 8,
+        "elevator_id": 1,
+        "pickup_time": 1016,
+        "arrival_time": 1026,
+        "total_time": 10,
+        "event": "request"
+    },
+    {
+        "time": 1016,
+        "floor": 2,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 1026,
+        "floor": 8,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 57,
+        "time": 1045,
+        "src": 8,
+        "target": 0,
+        "elevator_id": 1,
+        "pickup_time": 1045,
+        "arrival_time": 1057,
+        "total_time": 12,
+        "event": "request"
+    },
+    {
+        "time": 1045,
+        "floor": 8,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 1057,
+        "floor": 0,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 58,
+        "time": 1069,
+        "src": 5,
+        "target": 7,
+        "elevator_id": 2,
+        "pickup_time": 1072,
+        "arrival_time": 1077,
+        "total_time": 8,
+        "event": "request"
+    },
+    {
+        "time": 1072,
+        "floor": 5,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "request_id": 59,
+        "time": 1074,
+        "src": 1,
+        "target": 5,
+        "elevator_id": 1,
+        "pickup_time": 1075,
+        "arrival_time": 1082,
+        "total_time": 8,
+        "event": "request"
+    },
+    {
+        "time": 1075,
+        "floor": 1,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 1077,
+        "floor": 7,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "time": 1082,
+        "floor": 5,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 60,
+        "time": 1104,
+        "src": 4,
+        "target": 3,
+        "elevator_id": 1,
+        "pickup_time": 1105,
+        "arrival_time": 1109,
+        "total_time": 5,
+        "event": "request"
+    },
+    {
+        "time": 1105,
+        "floor": 4,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 1109,
+        "floor": 3,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 61,
+        "time": 1110,
+        "src": 3,
+        "target": 9,
+        "elevator_id": 1,
+        "pickup_time": 1112,
+        "arrival_time": 1122,
+        "total_time": 12,
+        "event": "request"
+    },
+    {
+        "time": 1112,
+        "floor": 3,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 62,
+        "time": 1117,
+        "src": 1,
+        "target": 7,
+        "elevator_id": 2,
+        "pickup_time": 1123,
+        "arrival_time": 1132,
+        "total_time": 15,
+        "event": "request"
+    },
+    {
+        "time": 1122,
+        "floor": 9,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 1123,
+        "floor": 1,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "request_id": 63,
+        "time": 1124,
+        "src": 8,
+        "target": 2,
+        "elevator_id": 3,
+        "pickup_time": 1124,
+        "arrival_time": 1134,
+        "total_time": 10,
+        "event": "request"
+    },
+    {
+        "time": 1124,
+        "floor": 8,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "time": 1132,
+        "floor": 7,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "request_id": 64,
+        "time": 1133,
+        "src": 7,
+        "target": 8,
+        "elevator_id": 1,
+        "pickup_time": 1135,
+        "arrival_time": 1139,
+        "total_time": 6,
+        "event": "request"
+    },
+    {
+        "time": 1134,
+        "floor": 2,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "time": 1135,
+        "floor": 7,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 1139,
+        "floor": 8,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 65,
+        "time": 1143,
+        "src": 4,
+        "target": 8,
+        "elevator_id": 3,
+        "pickup_time": 1145,
+        "arrival_time": 1152,
+        "total_time": 9,
+        "event": "request"
+    },
+    {
+        "time": 1145,
+        "floor": 4,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "time": 1152,
+        "floor": 8,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "request_id": 66,
+        "time": 1167,
+        "src": 6,
+        "target": 3,
+        "elevator_id": 2,
+        "pickup_time": 1168,
+        "arrival_time": 1174,
+        "total_time": 7,
+        "event": "request"
+    },
+    {
+        "time": 1168,
+        "floor": 6,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "time": 1174,
+        "floor": 3,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "request_id": 67,
+        "time": 1189,
+        "src": 3,
+        "target": 4,
+        "elevator_id": 2,
+        "pickup_time": 1189,
+        "arrival_time": 1194,
+        "total_time": 5,
+        "event": "request"
+    },
+    {
+        "time": 1189,
+        "floor": 3,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "time": 1194,
+        "floor": 4,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "request_id": 68,
+        "time": 1206,
+        "src": 5,
+        "target": 7,
+        "elevator_id": 2,
+        "pickup_time": 1207,
+        "arrival_time": 1212,
+        "total_time": 6,
+        "event": "request"
+    },
+    {
+        "time": 1207,
+        "floor": 5,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "time": 1212,
+        "floor": 7,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "request_id": 69,
+        "time": 1227,
+        "src": 7,
+        "target": 1,
+        "elevator_id": 1,
+        "pickup_time": 1228,
+        "arrival_time": 1237,
+        "total_time": 10,
+        "event": "request"
+    },
+    {
+        "time": 1228,
+        "floor": 7,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 1237,
+        "floor": 1,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 70,
+        "time": 1239,
+        "src": 3,
+        "target": 1,
+        "elevator_id": 1,
+        "pickup_time": 1242,
+        "arrival_time": 1247,
+        "total_time": 8,
+        "event": "request"
+    },
+    {
+        "time": 1242,
+        "floor": 3,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 1247,
+        "floor": 1,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 71,
+        "time": 1254,
+        "src": 0,
+        "target": 9,
+        "elevator_id": 1,
+        "pickup_time": 1255,
+        "arrival_time": 1267,
+        "total_time": 13,
+        "event": "request"
+    },
+    {
+        "time": 1255,
+        "floor": 0,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 1267,
+        "floor": 9,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 72,
+        "time": 1276,
+        "src": 3,
+        "target": 9,
+        "elevator_id": 2,
+        "pickup_time": 1280,
+        "arrival_time": 1289,
+        "total_time": 13,
+        "event": "request"
+    },
+    {
+        "time": 1280,
+        "floor": 3,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "request_id": 73,
+        "time": 1288,
+        "src": 0,
+        "target": 1,
+        "elevator_id": 3,
+        "pickup_time": 1296,
+        "arrival_time": 1300,
+        "total_time": 12,
+        "event": "request"
+    },
+    {
+        "time": 1289,
+        "floor": 9,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "time": 1296,
+        "floor": 0,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "time": 1300,
+        "floor": 1,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "request_id": 74,
+        "time": 1315,
+        "src": 0,
+        "target": 3,
+        "elevator_id": 3,
+        "pickup_time": 1316,
+        "arrival_time": 1322,
+        "total_time": 7,
+        "event": "request"
+    },
+    {
+        "time": 1316,
+        "floor": 0,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "request_id": 75,
+        "time": 1322,
+        "src": 0,
+        "target": 5,
+        "elevator_id": 3,
+        "pickup_time": 1328,
+        "arrival_time": 1336,
+        "total_time": 14,
+        "event": "request"
+    },
+    {
+        "time": 1322,
+        "floor": 3,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "time": 1328,
+        "floor": 0,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "request_id": 76,
+        "time": 1329,
+        "src": 8,
+        "target": 3,
+        "elevator_id": 1,
+        "pickup_time": 1330,
+        "arrival_time": 1338,
+        "total_time": 9,
+        "event": "request"
+    },
+    {
+        "time": 1330,
+        "floor": 8,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 1336,
+        "floor": 5,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "time": 1338,
+        "floor": 3,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 77,
+        "time": 1342,
+        "src": 7,
+        "target": 3,
+        "elevator_id": 2,
+        "pickup_time": 1344,
+        "arrival_time": 1351,
+        "total_time": 9,
+        "event": "request"
+    },
+    {
+        "time": 1344,
+        "floor": 7,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "time": 1351,
+        "floor": 3,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "request_id": 78,
+        "time": 1364,
+        "src": 2,
+        "target": 9,
+        "elevator_id": 1,
+        "pickup_time": 1365,
+        "arrival_time": 1375,
+        "total_time": 11,
+        "event": "request"
+    },
+    {
+        "time": 1365,
+        "floor": 2,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 1375,
+        "floor": 9,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 79,
+        "time": 1387,
+        "src": 7,
+        "target": 3,
+        "elevator_id": 1,
+        "pickup_time": 1389,
+        "arrival_time": 1396,
+        "total_time": 9,
+        "event": "request"
+    },
+    {
+        "time": 1389,
+        "floor": 7,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 1396,
+        "floor": 3,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 80,
+        "time": 1417,
+        "src": 7,
+        "target": 6,
+        "elevator_id": 3,
+        "pickup_time": 1419,
+        "arrival_time": 1423,
+        "total_time": 6,
+        "event": "request"
+    },
+    {
+        "time": 1419,
+        "floor": 7,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "time": 1423,
+        "floor": 6,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "request_id": 81,
+        "time": 1428,
+        "src": 1,
+        "target": 6,
+        "elevator_id": 1,
+        "pickup_time": 1430,
+        "arrival_time": 1438,
+        "total_time": 10,
+        "event": "request"
+    },
+    {
+        "time": 1430,
+        "floor": 1,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 1438,
+        "floor": 6,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 82,
+        "time": 1444,
+        "src": 6,
+        "target": 7,
+        "elevator_id": 1,
+        "pickup_time": 1444,
+        "arrival_time": 1449,
+        "total_time": 5,
+        "event": "request"
+    },
+    {
+        "time": 1444,
+        "floor": 6,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 1449,
+        "floor": 7,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 83,
+        "time": 1472,
+        "src": 0,
+        "target": 1,
+        "elevator_id": 2,
+        "pickup_time": 1475,
+        "arrival_time": 1479,
+        "total_time": 7,
+        "event": "request"
+    },
+    {
+        "time": 1475,
+        "floor": 0,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "request_id": 84,
+        "time": 1478,
+        "src": 6,
+        "target": 5,
+        "elevator_id": 1,
+        "pickup_time": 1479,
+        "arrival_time": 1483,
+        "total_time": 5,
+        "event": "request"
+    },
+    {
+        "time": 1479,
+        "floor": 6,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 1479,
+        "floor": 1,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "time": 1483,
+        "floor": 5,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 85,
+        "time": 1508,
+        "src": 1,
+        "target": 3,
+        "elevator_id": 2,
+        "pickup_time": 1508,
+        "arrival_time": 1514,
+        "total_time": 6,
+        "event": "request"
+    },
+    {
+        "time": 1508,
+        "floor": 1,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "time": 1514,
+        "floor": 3,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "request_id": 86,
+        "time": 1519,
+        "src": 3,
+        "target": 8,
+        "elevator_id": 2,
+        "pickup_time": 1519,
+        "arrival_time": 1528,
+        "total_time": 9,
+        "event": "request"
+    },
+    {
+        "time": 1519,
+        "floor": 3,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "time": 1528,
+        "floor": 8,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "request_id": 87,
+        "time": 1538,
+        "src": 2,
+        "target": 6,
+        "elevator_id": 1,
+        "pickup_time": 1541,
+        "arrival_time": 1548,
+        "total_time": 10,
+        "event": "request"
+    },
+    {
+        "time": 1541,
+        "floor": 2,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 88,
+        "time": 1548,
+        "src": 4,
+        "target": 7,
+        "elevator_id": 3,
+        "pickup_time": 1550,
+        "arrival_time": 1556,
+        "total_time": 8,
+        "event": "request"
+    },
+    {
+        "time": 1548,
+        "floor": 6,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 1550,
+        "floor": 4,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "time": 1556,
+        "floor": 7,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "request_id": 89,
+        "time": 1560,
+        "src": 1,
+        "target": 7,
+        "elevator_id": 1,
+        "pickup_time": 1565,
+        "arrival_time": 1574,
+        "total_time": 14,
+        "event": "request"
+    },
+    {
+        "time": 1565,
+        "floor": 1,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 1574,
+        "floor": 7,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 90,
+        "time": 1590,
+        "src": 8,
+        "target": 1,
+        "elevator_id": 1,
+        "pickup_time": 1591,
+        "arrival_time": 1601,
+        "total_time": 11,
+        "event": "request"
+    },
+    {
+        "time": 1591,
+        "floor": 8,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 91,
+        "time": 1596,
+        "src": 8,
+        "target": 0,
+        "elevator_id": 2,
+        "pickup_time": 1596,
+        "arrival_time": 1608,
+        "total_time": 12,
+        "event": "request"
+    },
+    {
+        "time": 1596,
+        "floor": 8,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "time": 1601,
+        "floor": 1,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 92,
+        "time": 1603,
+        "src": 3,
+        "target": 2,
+        "elevator_id": 1,
+        "pickup_time": 1606,
+        "arrival_time": 1610,
+        "total_time": 7,
+        "event": "request"
+    },
+    {
+        "time": 1606,
+        "floor": 3,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 1608,
+        "floor": 0,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "time": 1610,
+        "floor": 2,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 93,
+        "time": 1621,
+        "src": 7,
+        "target": 3,
+        "elevator_id": 3,
+        "pickup_time": 1621,
+        "arrival_time": 1629,
+        "total_time": 8,
+        "event": "request"
+    },
+    {
+        "time": 1621,
+        "floor": 7,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "time": 1629,
+        "floor": 3,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "request_id": 94,
+        "time": 1638,
+        "src": 0,
+        "target": 2,
+        "elevator_id": 2,
+        "pickup_time": 1638,
+        "arrival_time": 1644,
+        "total_time": 6,
+        "event": "request"
+    },
+    {
+        "time": 1638,
+        "floor": 0,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "time": 1644,
+        "floor": 2,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "request_id": 95,
+        "time": 1655,
+        "src": 0,
+        "target": 6,
+        "elevator_id": 1,
+        "pickup_time": 1657,
+        "arrival_time": 1666,
+        "total_time": 11,
+        "event": "request"
+    },
+    {
+        "time": 1657,
+        "floor": 0,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 1666,
+        "floor": 6,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 96,
+        "time": 1668,
+        "src": 7,
+        "target": 4,
+        "elevator_id": 1,
+        "pickup_time": 1670,
+        "arrival_time": 1676,
+        "total_time": 8,
+        "event": "request"
+    },
+    {
+        "time": 1670,
+        "floor": 7,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 1676,
+        "floor": 4,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 97,
+        "time": 1686,
+        "src": 8,
+        "target": 7,
+        "elevator_id": 1,
+        "pickup_time": 1690,
+        "arrival_time": 1694,
+        "total_time": 8,
+        "event": "request"
+    },
+    {
+        "time": 1690,
+        "floor": 8,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 1694,
+        "floor": 7,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "request_id": 98,
+        "time": 1695,
+        "src": 3,
+        "target": 4,
+        "elevator_id": 2,
+        "pickup_time": 1696,
+        "arrival_time": 1700,
+        "total_time": 5,
+        "event": "request"
+    },
+    {
+        "time": 1696,
+        "floor": 3,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "time": 1700,
+        "floor": 4,
+        "elevator_id": 2,
+        "event": "stop"
+    },
+    {
+        "request_id": 99,
+        "time": 1706,
+        "src": 0,
+        "target": 9,
+        "elevator_id": 3,
+        "pickup_time": 1709,
+        "arrival_time": 1721,
+        "total_time": 15,
+        "event": "request"
+    },
+    {
+        "time": 1709,
+        "floor": 0,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "time": 1721,
+        "floor": 9,
+        "elevator_id": 3,
+        "event": "stop"
+    },
+    {
+        "request_id": 100,
+        "time": 1734,
+        "src": 8,
+        "target": 0,
+        "elevator_id": 1,
+        "pickup_time": 1735,
+        "arrival_time": 1746,
+        "total_time": 12,
+        "event": "request"
+    },
+    {
+        "time": 1735,
+        "floor": 8,
+        "elevator_id": 1,
+        "event": "stop"
+    },
+    {
+        "time": 1746,
+        "floor": 0,
+        "elevator_id": 1,
+        "event": "stop"
+    }
+]
