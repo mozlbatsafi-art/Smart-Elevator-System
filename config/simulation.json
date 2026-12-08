@@ -1,0 +1,41 @@
+{
+    "building": {
+        "num_floors": 10,
+        "min_floor": 0,
+        "max_floor": 9
+    },
+    "elevators": {
+        "count": 3,
+        "capacity": 8,
+        "max_weight_kg": 640,
+        "speed_floors_per_second": 1,
+        "door_time": 3,
+        "initial_floors": [0, 4, 9]
+    },
+    "simulation": {
+        "duration": 3600,
+        "time_step": 1,
+        "random_seed": 42
+    },
+    "requests": {
+        "count": 100,
+        "min_interval": 5,
+        "max_interval": 30,
+        "traffic_pattern": "random"
+    },
+    "sensors": {
+        "position": true,
+        "speed": true,
+        "weight": true,
+        "vibration": true,
+        "door_obstruction": true
+    },
+    "allocation": {
+        "algorithm": "greedy_cost",
+        "mode": "local"
+    },
+    "communication": {
+        "protocol": "WiFi",
+        "port": 8080
+    }
+}
