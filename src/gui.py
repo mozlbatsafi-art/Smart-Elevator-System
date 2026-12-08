@@ -18,7 +18,7 @@ class GUI:
             self.root,
             text="Smart Elevator System",
             font=("Arial", 24, "bold"),
-            bg="#f0f4f8"
+            bg="#f0f4f8", fg="#0f172a"
         )
         title.pack(pady=15)
 
@@ -33,11 +33,11 @@ class GUI:
         self.stats = tk.Label(
             self.root,
             font=("Arial", 13),
-            bg="#f0f4f8"
+            bg="#f0f4f8", fg="#0f172a"
         )
         self.stats.pack(pady=10)
 
-        controls = tk.Frame(self.root)
+        controls = tk.Frame(self.root, bg="#f0f4f8")
         controls.pack(pady=10)
 
         tk.Button(
@@ -60,6 +60,17 @@ class GUI:
 
         columns = ("ID", "Source", "Target",
                    "Elevator", "Status")
+
+        style = ttk.Style(self.root)
+        style.theme_use("clam")
+        style.configure("Treeview",
+                        background="white",
+                        foreground="#0f172a",
+                        fieldbackground="white",
+                        rowheight=25)
+        style.configure("Treeview.Heading",
+                        background="#1e293b",
+                        foreground="white")
 
         self.table = ttk.Treeview(
             self.root,
@@ -104,7 +115,7 @@ class GUI:
 
             self.canvas.create_text(
                 25, y - floor_height / 2,
-                text=str(floor)
+                text=str(floor), fill="#0f172a"
             )
 
         colors = ["#2563eb", "#16a34a", "#d97706"]
@@ -153,7 +164,7 @@ class GUI:
                 x + (shaft_width - 20) / 2,
                 380,
                 text=f"Elevator {elevator.elevator_id}",
-                font=("Arial", 12, "bold")
+                font=("Arial", 12, "bold"), fill="#0f172a"
             )
 
     def display_statistics(self):
