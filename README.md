@@ -146,4 +146,7 @@ The ESP32 executes the elevator allocation algorithm and communicates with the P
 ### Conclusion
 
 The physical ESP32-S3 successfully performed elevator allocation and communicated with the graphical simulator. All 100 passenger requests were completed successfully. Automatic startup was also tested after disconnecting and reconnecting the microcontroller.
+### Hardware Test Screenshot
+
+![Successful ESP32 Hardware Test](hardware-test-result.png)
 
