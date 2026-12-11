@@ -122,4 +122,28 @@ The simulation successfully completed all generated
 passenger requests and reduced the total passenger
 travel time by 6.60% compared with the nearest
 elevator algorithm in the tested scenario.
+## ESP32 Hardware Integration Test
+
+The system was successfully tested using a physical ESP32-S3 microcontroller running MicroPython v1.29.0.
+
+The ESP32 executes the elevator allocation algorithm and communicates with the Python simulator over Wi-Fi using TCP and JSON on port 8080.
+
+### Hardware Test Results
+
+| Parameter | Result |
+|---|---|
+| Microcontroller | ESP32-S3 |
+| Communication | Wi-Fi / TCP / JSON |
+| Total requests | 100 |
+| Completed requests | 100 |
+| Completion rate | 100% |
+| Average journey time | 8.78 seconds |
+| Simulation time | 1746 seconds |
+| Remaining waiting requests | 0 |
+| Automatic startup after power cycle | Passed |
+| Hardware integration test | Passed |
+
+### Conclusion
+
+The physical ESP32-S3 successfully performed elevator allocation and communicated with the graphical simulator. All 100 passenger requests were completed successfully. Automatic startup was also tested after disconnecting and reconnecting the microcontroller.
 
